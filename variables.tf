@@ -1,0 +1,4 @@
+variable "dummyvariable" {
+  default = "wezvatech"
+
+}
